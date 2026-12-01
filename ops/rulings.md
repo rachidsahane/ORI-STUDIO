@@ -14,6 +14,17 @@ R30–R44: one file each under `ops/rulings/` (see directory listing).
 | R48 | PD-1 MCP host registry tier 2 | `ops/rulings/R48-operator-answers-of-2026-10-19-pd1-mcp-registry.md` |
 | R49 | ORI-T-0197 interim deviation; batch 12 Q7 yes | `ops/rulings/R49-operator-answers-of-2026-10-19-r1-deviation-q7.md` |
 | R50 | ORI-T-0199 `test_modified`; two ORI-T-0197 tests | `ops/rulings/R50-test-modifications-for-0199.md` |
+| R51 | Ori Studio becomes Ori OS (draft, awaiting signature) | `ops/rulings/R51-ori-studio-becomes-ori-os.md` |
+| R52 | The methodology is editable outside its core (draft) | `ops/rulings/R52-the-methodology-is-editable-outside-its-core.md` |
+| R53 | Providers are an open setting (draft) | `ops/rulings/R53-providers-are-an-open-setting.md` |
+| R54 | Tiers and permissions are settings (draft) | `ops/rulings/R54-tiers-and-permissions-are-settings.md` |
+| R55 | NixOS is the base (draft) | `ops/rulings/R55-nixos-is-the-base.md` |
+| R56 | One OS; isolation chosen by the system (draft) | `ops/rulings/R56-one-os-isolation-chosen-by-the-system.md` |
+| R57 | The cross-platform app is dropped (draft) | `ops/rulings/R57-the-cross-platform-app-is-dropped.md` |
+| R58 | A full desktop OS operable by the agents (draft) | `ops/rulings/R58-a-full-desktop-os-operable-by-the-agents.md` |
+| R59 | The project adopts AICD v0.4 (draft) | `ops/rulings/R59-the-project-adopts-aicd-v0.4.md` |
+| R60 | Decisions taken under delegation D-12 (draft, signed item by item) | `ops/rulings/R60-decisions-taken-under-delegation.md` |
+| R61 | AICD is a guide; every tool is a connection (draft) | `ops/rulings/R61-aicd-is-a-guide-and-every-tool-is-a-connection.md` |
 
 Decisions the lead made under the operator's standing rule 5: anything the specification already decides, the lead decides. Each names the document that decides it. A ruling that authorizes a deviation from a specification document is recorded here **and** the document is corrected in a specification PR in the same batch, under standing rule 6. A ruling is not a specification change; it is the record of how an existing specification was read.
 

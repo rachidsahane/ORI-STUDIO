@@ -2813,3 +2813,45 @@ Written by the lead on 2026-10-19 under [[R31]] and [[R50]].
 | 124 | ORI-T-0199, Q7 `document.submitted` | `registry.rs`, new `documents.rs`, `tests/ori_t_0199_document_submitted.rs`; **modify** two tests in `ori_t_0197_registry.rs` per [[R50]]; queue `lib.rs` | 1 | 2026-10-19, **designed**; [[R50]] test edits approved; **dispatch after PR 85 merge** |
 
 **State after this section:** claims held unchanged (20, 112, 117, 123, **122**). Claim **124** updated for [[R50]]. Next free identifier: **ORI-T-0200**.
+
+---
+
+## Ori OS transition, phase 0: ORI-T-0200 to ORI-T-0223 allocated; claims 125 to 129
+
+Written by the lead on 2026-12-01 under [[R25]] and [[R31]], for phase 0 of `transition/13-ROADMAP.md`. The session's instructions limit it to phase 0: rulings, methodology v0.4, the audit, and the specification tickets. Nothing in batches B3 onward of `transition/11-ENGINE-REFACTOR.md`, no NixOS module, no Ori Console.
+
+**Overlap check.** The claims held before this section are 20, 112, 117, 122, 123 and 124 (`crates/ori-watch`, `crates/ori-mcp`, `crates/ori-memory/src/retrieval.rs`, `crates/ori-flows`). None of claims 125 to 129 touches them. Claim 128 reads `crates/` and writes nothing there.
+
+| # | Ticket | Modules (declared scope) | Tier | Recorded |
+|---|---|---|---|---|
+| 125 | ORI-T-0200, phase 0 records | `ops/rulings/R51-*` to `R61-*` (new), the index rows of `ops/rulings.md`, `ops/escalations/E-0014-*` and `E-0015-*` (new), `ops/tickets/ORI-T-0201-*` to `ORI-T-0223-*` (new), this section of `ops/lock-table.md`, the transition section of `ops/phase-1-backlog.md` | 2: it carries eleven draft rulings, each tier 2 by content. `ops/` has no row in `spec/RISK_MAP.md`, which is itself a gap | 2026-12-01, lead session (Opus 5.5) |
+| 126 | ORI-T-0201, methodology v0.4 (batch B1) | `methodology/AICD_Methodology_v0.3.html` (removed), `methodology/AICD_Methodology_v0.4.html` (new), `methodology/sections.json`, `crates/ori-gates/src/sections.rs` (`SOURCE_PATH` only), `crates/ori-core/src/error.rs` (two doc comments), `.gitattributes` (one comment), `NOTICE` (one line). **Pending [[E-0015]]:** the five tests it names, and nothing else | 2 by [[R59]] (methodology version). By path alone it is tier 1 (`ori-gates (runners)`, `ori-core (other types)`); `methodology/` has no row in `spec/RISK_MAP.md` | 2026-12-01, lead session; blocked on [[E-0014]] and [[E-0015]] |
+| 127 | ORI-T-0202, v0.4 content-review list (batch B1) | `ops/methodology-v0.4-content-review.md` (new). Reads `crates/`, writes nothing there | 1 | 2026-12-01, lead session |
+| 128 | ORI-T-0203, role and tier audit (batch B2) | `ops/audit-roles-and-tiers.md` (new). Reads `crates/`, writes nothing there | 1 | 2026-12-01, lead session |
+| 129 | ORI-T-0204, PROJECT_BRIEF version 0.2 | `spec/PROJECT_BRIEF.md` | 2: [[R51]] makes the rewrite tier 2 (by path, `spec/` is tier 1) | 2026-12-01, documentation role (Opus 5.5) on `spec/ORI-T-0204-project-brief-v0.2` |
+
+**Allocated, not claimed.** Each has a package under `ops/tickets/`. A claim is written when it is dispatched.
+
+| Ticket | Work | Role | Tier |
+|---|---|---|---|
+| ORI-T-0205 | ADR-0004, Ori OS is a NixOS-based distribution, Linux only | Documentation | 2 (ADR) |
+| ORI-T-0206 | ADR-0005, the methodology as a data pack with a locked core | Documentation | 2 |
+| ORI-T-0207 | ADR-0006, the provider registry | Documentation | 2 |
+| ORI-T-0208 | ADR-0007, GNOME for the human desktop; a headless compositor per agent | Documentation | 2 |
+| ORI-T-0209 | ADR-0008, agents operate apps in three levels | Documentation | 2 |
+| ORI-T-0210 | ADR-0009, sandbox level by detection, minimum per role | Documentation | 2 |
+| ORI-T-0211 | ADR-0010, one machine by default; forge and runners kept apart; splitting | Documentation | 2 |
+| ORI-T-0212 | ADR-0011, apps through Flatpak, granted per role | Documentation | 2 |
+| ORI-T-0213 | ADR-0012, Ori Console replaces the cross-platform desktop app | Documentation | 2 |
+| ORI-T-0214 | ADR-0013, remote access by remote desktop on a private network only | Documentation | 2 |
+| ORI-T-0215 | ADR-0014, automatic tier 1 for this project, with a sampled post-merge audit | Documentation | 2 |
+| ORI-T-0216 | ADR-0015, the "desk task" ticket category, as a Change Proposal | Documentation | 2 |
+| ORI-T-0217 | ADR-0016, open connection points | Documentation | 2 |
+| ORI-T-0218 | ADR-0001 amended for Ori OS | Documentation | 2 |
+| ORI-T-0219 | ADR-0002 rewritten against AICD v0.4 §38 | Documentation | 2 |
+| ORI-T-0220 | `spec/agents/CLAUDE.md` and the `spec/README.md` methodology row name the v0.4 file | Documentation | 1 |
+| ORI-T-0221 | Root `CLAUDE.md` regenerated from ORI-T-0220 | Coder | 1 |
+| ORI-T-0222 | `TRADEMARK.md` | The operator writes the policy; a coder places it | 1 |
+| ORI-T-0223 | Templates A.6, A.7 and A.8 in `templates/` | Coder | 1 |
+
+**State after this section:** claims held: 20, 112, 117, 122, 123, 124, and **125 to 129**. Next free identifier: **ORI-T-0224**. Next free claim: **130**.
