@@ -363,3 +363,25 @@ Recorded so they are not lost. None is caused by batch 0 and none blocks batch 1
 | Journeys J-08, J-09 and J-10 have no end-to-end coverage: TESTING scopes the suite to J-01 to J-07 while PRD defines ten and says journeys are what the suite exercises | TESTING §1, PRD §5 |
 | The methodology bundle has a version-bearing filename, `AICD_Methodology_v0.3.html`. Batch 0 points CLAUDE.md at the real name. Whether the bundle should ship under a version-stable name is worth deciding before PRD A-09's upgrade flow is built | CLAUDE.md, PRD A-09 |
 | `spec/agents/CLAUDE.md` does not exist; only the root copy does. Batch 0 records this honestly in the registry and ORI-T-0007 creates it | README, ORI-T-0007 |
+
+---
+
+## Ori OS transition, phase 0 (entered 2026-12-01)
+
+Not phase 1 work. Entered here because the note at the end of `ops/rulings.md` requires a ruling that names work to name its ticket and enter it in this file, in the same commit as the ruling. Rulings [[R51]] to [[R61]] are drafts awaiting the operator's signature, and the tickets below are what they name for phase 0 of `transition/13-ROADMAP.md`. Allocations and claims are in `ops/lock-table.md`, section "Ori OS transition, phase 0".
+
+| Ticket | Work | Tier | Depends on | Preconditions, verified 2026-12-01 |
+|---|---|---|---|---|
+| ORI-T-0200 | Rulings R51 to R61, escalations E-0014 and E-0015, these allocations | 2 | Nothing | None |
+| ORI-T-0201 | Methodology v0.4 into the repository (batch B1) | 2 | ORI-T-0200 | **UNVERIFIED:** the v0.4 file named in the instructions does not exist ([[E-0014]]). Five tests need the operator's answer ([[E-0015]]) |
+| ORI-T-0202 | v0.4 content-review list (batch B1) | 1 | ORI-T-0201's candidate | The candidate HTML, verified present by hash outside the repository |
+| ORI-T-0203 | Role and tier audit (batch B2) | 1 | Nothing in code; reads `main` at `3663b07` | `crates/` at `3663b07`, verified |
+| ORI-T-0204 | PROJECT_BRIEF version 0.2 | 2 | [[R51]] to [[R61]] signed before merge | `transition/01-VISION.md`, verified |
+| ORI-T-0205 to ORI-T-0217 | ADR-0004 to ADR-0016 | 2 | ORI-T-0204 approved (`transition/12-SPEC-CHANGES.md` section 1: rulings, then the brief, then the ADRs) | Per package. Seven rest on rows of `transition/10-TOOLS.md` marked To verify and are written "proposed" |
+| ORI-T-0218 | ADR-0001 amended | 2 | ORI-T-0204 | None |
+| ORI-T-0219 | ADR-0002 rewritten against v0.4 §38 | 2 | ORI-T-0201 merged, [[R59]] and [[R60]] Q9 and PD-04 signed | **UNVERIFIED** until ORI-T-0201 merges |
+| ORI-T-0220, ORI-T-0221 | `CLAUDE.md` pair names the v0.4 file | 1 | Merge with ORI-T-0201 | As ORI-T-0201 |
+| ORI-T-0222 | `TRADEMARK.md` | 1 | The operator's text | **UNVERIFIED:** no policy text exists in this repository |
+| ORI-T-0223 | Templates A.6 to A.8 | 1 | ORI-T-0201 merged | As ORI-T-0201 |
+
+Everything after phase 0 (batches B3 to B14, tracks O and C) is not ticketed. It is ticketed at batch planning, after ORI-T-0203 sizes it.
